@@ -1,0 +1,2 @@
+# Requerimientos
+ejercicio: un cliente desea un software para cierta area de ventas. el ingeniero de software, despues de varias platicas, obtuvo un registro de 80 requerimientos, obtener el tiempo y costo estimados, considerando que la empresa cuenta con 5 desarrolladores que trabajan paralelamente es decir al mismo tiempo
